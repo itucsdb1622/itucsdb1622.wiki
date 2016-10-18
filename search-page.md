@@ -1,1 +1,1 @@
-[IMG](http://i64.tinypic.com/2ivo8c1.jpg)
+![IMG](http://tinypic.com/r/2ivo8c1/9)
