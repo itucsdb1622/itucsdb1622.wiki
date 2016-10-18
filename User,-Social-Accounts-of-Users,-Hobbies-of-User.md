@@ -1,1 +1,1 @@
-this area will get filled later
+# Ara Aşama 2
