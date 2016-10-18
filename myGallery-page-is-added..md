@@ -1,3 +1,4 @@
 ## Ara Aşama 2
 
-![myGallery page screenshot](http://i63.tinypic.com/rlc2ma.jpg)
+![myGallery page screenshot](http://i68.tinypic.com/spxc94.png)
+
