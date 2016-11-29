@@ -1,3 +1,17 @@
+# Ara Aşama 5
+[my profile screen](http://oi63.tinypic.com/b4xape.jpg)
+Görselde görüldüğü üzere sosyal medya hesabı eklemek için ve bu hesapları silmek için buton ekledim.
+Bu butonların altındaki dikdörtgen içine alınmış alanda ise sosyal medya hesapları var ise gösterilmektedir.
+
+[Sosyal medya hesabı ekleme ekranı](http://oi63.tinypic.com/s1ry2t.jpg)
+Profil sayfamızdaki "Add social media account" butonuna bastığımızda karşımıza görseldeki sayfa gelmektedir.
+Bu alanlara ilgili sosyal medya hesaplarımızı yazıp "Submit" butonuna tıkladığımızda yazdığımız sosyal medya hesapları eklenecektir database'imize ve bizi profil sayfamıza geri yönlendirecektir. Bu hesaplar profil sayfamızda gözükecektir ilgili alanlarda.
+
+[Sosyal medya hesabı silme ekranı](http://oi65.tinypic.com/w8w6cj.jpg)
+Profil sayfamızdaki "Remove social media info" butonuna bastığımızda karşımıza görseldeki sayfa gelmektedir.
+Bize sosyal medya hesaplarımızı silmek istediğimiz ve bundan emin olup olmadığımız sorulmaktadır. Eğer cevabımız evet ise "Yes" butonuna basarak silme işlemimizi onaylıyoruz ve bütün sosyal medya hesaplarımız silinecektir. Sonrasında ise profil sayfamıza geri yönlendirileceğiz.
+
+
 # Ara Aşama 4
 [login screen](http://oi64.tinypic.com/vmq6bn.jpg)
 Görselde de görüldüğü gibi eğer sistemde olmayan bir account bilgisi ile giriş yapmaya çalışırsak bir selection ile database taranıyor ve uyuşmazlık tespit edilip hata mesajı gösteriliyor(Böylece SELECT yapmış oldum).
