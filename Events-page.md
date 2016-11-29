@@ -22,6 +22,10 @@ Cumhuriyet Bayramı çoktan geçtiğine göre artık onu silebiliriz, event'in y
 Herhangi bir event'in sayfasında Add Picture butonuna tıkladığı zaman kullanıcı add_picture sayfasına yönlendirilir. event_pics_tb tablosu oluşturulur.
 ![](http://i67.tinypic.com/ziwpr9.png)
 Bu sayfada görsel URL'si girilip Add butonuna tıklandığında görsel tabloya eklenir ve artık event sayfasında görünür hale gelir. İki eklemeden sonra:
-![](http://i68.tinypic.com/2lx6nfd.png)
-event sayfasındaki küçük görsele tıklandığında görsel sayfasına ulaşılır.
 ![](http://i63.tinypic.com/295yb9g.png)
+event sayfasındaki küçük görsele tıklandığında görsel sayfasına ulaşılır. Bu sayfadan görsel güncellenebilir veya silinebilir.
+![](http://i67.tinypic.com/rhrf9x.png)
+Yeni bir URL girilip Update butonuna tıklandığı zaman görsel güncellenir ve kullanıcı event sayfasına yönlendirilir.
+![](http://i67.tinypic.com/2u61af8.png)
+Delete butonuna tıklandığı zaman ise görsel silinir ve kullanıcı event sayfasına yönlendirilir.
+![](http://i65.tinypic.com/23mprhs.png)
