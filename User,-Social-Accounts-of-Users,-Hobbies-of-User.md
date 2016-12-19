@@ -1,3 +1,15 @@
+# Son Aşama
+[my profile screen](http://oi64.tinypic.com/vfif15.jpg)
+Görselde görüldüğü gibi kullanıcının hobilerinin görünebildiği bir tablo ekledim profil sayfasına.
+Default bir profil fotoğrafı görseli ekledim. Böylece kullanıcılar fotoğraf yüklemedikleri zaman fotoğraf yüklemedikleri belli olmuş olacak hem de sayfa bütünlüğü korunmuş olacak.
+Bunlara ek olarak sayfanın ortasında yer alan tabloları ve butonları sol tarafa hizalayarak sayfanın kullanıcı deneyimi tarafındaki işlevini iyileştirmiş oldum. 
+
+"Add or update profile informations" butonuna tıklayarak görseldeki sayfaya gidebiliriz.
+[social_accounts](http://oi65.tinypic.com/nl7hao.jpg)
+Bu sayfadan guitar, basketball ve football alanlarindan hangileri hobimiz ise bunlari secebilir ve profil sayfamizda gozukmesini saglayabiliriz. 
+
+Yine üstteki görsellerde gözünüze çarpacağı gibi sayfanın sağ üstünde bir çıkış görseli yer almakta. Bu görsele tıkladığımızda logout olmaktayız. Bu buton görselini jenerik tasarıma eklediğim için bu butona her sayfadan erişmek mümkün. 
+
 # Ara Aşama 5
 [my profile screen](http://oi63.tinypic.com/b4xape.jpg)
 Görselde görüldüğü üzere sosyal medya hesabı eklemek için ve bu hesapları silmek için buton ekledim.
