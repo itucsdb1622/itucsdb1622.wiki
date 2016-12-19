@@ -29,3 +29,13 @@ Yeni bir URL girilip Update butonuna tıklandığı zaman görsel güncellenir v
 ![](http://i67.tinypic.com/2u61af8.png)
 Delete butonuna tıklandığı zaman ise görsel silinir ve kullanıcı event sayfasına yönlendirilir.
 ![](http://i65.tinypic.com/23mprhs.png)
+
+![](http://www.use.com/JsycM)
+http://www.use.com/JsycN
+http://www.use.com/JsycO
+http://www.use.com/JsycP
+http://www.use.com/JsycQ
+http://www.use.com/JsycR
+http://www.use.com/JsycS
+http://www.use.com/JsycT
+http://www.use.com/JsycU
