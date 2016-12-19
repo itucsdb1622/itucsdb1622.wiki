@@ -1,3 +1,18 @@
+# Son Aşama
+Bu kısım için eğitim geçmişi varlığını oluşturdum. Bu varlık kullanıcıya eğitim geçmişini kaydedip profil sayfasında görebilmesini sağlıyor. Bunun için öncelikle profil sayfasından "Add or update profil information" butonuna tıklayarak profil bilgilerinin girildiği sayfaya gidiyoruz. Bu sayfada gerekli kısımları doldurup submit butonuna basıyoruz. 
+![IMG](http://i66.tinypic.com/2h35sp3.jpg)
+Bunu yaptığımızda eğitim bilgilerimiz profil sayfamıza geliyor.
+![IMG](http://i66.tinypic.com/14l2czs.jpg)
+Bilgileri güncellemek için tekrar "Add or update profil information" butonuna basarak o sayfaya gidiyoruz. Burada güncellemek istediğimiz kısmı doldurarak submit butonuna basıyoruz.
+![IMG](http://i67.tinypic.com/vl4is.jpg)
+Örnegin burada daha önce "csdfl" olarak girdiğimiz lise bilgimizi "cankırı sdfl" olarak değiştirmek istiyoruz. Bu yüzden lise kısmını doldurup submit butonuna basıyoruz.
+![IMG](http://i68.tinypic.com/v8lz0m.jpg)
+Ve lise bilgimizin güncellenmiş olduğunu görüyoruz. Son olarak bu bilgileri silmek için ise "Remove profile information" butonuna basarak buradan silmek istediğimiz eğitim geçmişimizi işaretliyoruz.
+![IMG](http://i63.tinypic.com/e0jwur.jpg)
+Örnek olarak biz burada üniversite bilgimizi silmek istiyoruz. Bunun için "Universite bilgimi silmek istiyorum" seçeneğini işaretleyerek yes butonuna basıyoruz.
+![IMG](http://i68.tinypic.com/30c4yus.jpg)
+Ve artık üniversite kısmı boş olarak karşımıza geliyor.
+
 # Ara Aşama 5
 Bu kısımda daha önce yaptığım arama table ı için düzenlemeler yaptım. Artık aramalarımız sisteme o anda giriş yapmış kullanıcının idsini de tutuyor. Uygulamalı olarak aşağıda sisteme giriş yapmış iki faklı kullanıcı için arama sonuçları bulunuyor.
 ![IMG](http://i66.tinypic.com/t5j9rc.jpg)
